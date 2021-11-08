@@ -1,0 +1,1 @@
+Part 1. I joined because I made a survival game and it has 600 lines of code. I was afraid about my PC getting destroyed along with my game. so I came here, to GitHub.
